@@ -1,0 +1,6 @@
+{
+  "name": "AtomLab GCSE",
+  "description": "Interactive AQA GCSE Chemistry and Physics simulations exploring the discovery of atomic structure from Dalton to Chadwick, with interactive timelines and model quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
